@@ -1,20 +1,75 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<title>step3test</title>
-<meta charset="UTF-8">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width" , initial-scale="1.0">
+  <title>step3test</title>
+  <link rel="test.css">
 </head>
 <body>
-<h2>世界一甘いお店</h2>
-<table>
-  <tr>
-    <th>お名前</th>
-    <th>価格</th>
-  </tr>
-  <tr>
-    <td>ショコラ</td>
-    <td>100円</td>
-  </tr>
-</table>
+  <h2>世界一甘いお店</h2>
+  <nav>
+    <ul>
+      <li><a href="#top">トップ</a></li>
+      <li><a href="#info">新着情報</a></li>
+      <li><a href="#sweets">おすすめのスイーツ</a></li>
+      <li><a href="#contact">お問い合わせ</a></li>
+    </ul>
+  </nav>
+  <table border="4px">
+    <tr>
+      <th>お名前</th>
+      <td>
+        <input type="text" id="name" name="name" size="40"></input>
+      </td>
+    </tr>
+    <tr>
+      <th>お近くのお店</th>
+      <td>
+        <select id="near-shop" name="near-shop">
+          <option value="">北海道・東北</option>
+          <option value="">関東</option>
+          <option value="">中部</option>
+          <option value="">関西</option>
+          <option value="">中国・四国</option>
+          <option value="">九州・沖縄</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <th>電話</th>
+      <td>
+        <input type="text" id="phone" name="phone" size="40"></input>
+      </td>
+    </tr>
+    <tr>
+      <th>電話番号</th>
+      <td>
+        <input type="text" id="phone-number" name="phone-number" size="40"></input>
+      </td>
+    </tr>
+    <tr>
+      <th>メールアドレス</th>
+      <td>
+        <input type="text" id="mail" name="mail" size="40"></input>
+      </td>
+    </tr>
+    <tr>
+      <th>お問い合わせ種別</th>
+      <td>
+        <label><input type="radio" id="mail" name="mail">商品について</input></label>
+        <label><input type="radio" id="mail" name="mail">従業員について</input></label>
+      </td>
+    </tr>
+    <tr>
+      <th>お問い合わせ内容</th>
+      <td>
+        <textarea id="contact-content" name="contact-content" rows="5" cols="30"></textarea>
+      </td>
+    </tr>
+  </table>
+  <br>
+  <!--送信ボタン-->
+  <button type="submit">送信</button>
 </body>
 </html>
